@@ -32,13 +32,14 @@ This project detects and counts people from:
 
 ## 📂 Project Structure
 
+```
 Human-Detection/
 │
 ├── human-detector.py
 ├── sample_image.jpg
 ├── sample_video.mp4
 └── README.md
-
+```
 
 ---
 
